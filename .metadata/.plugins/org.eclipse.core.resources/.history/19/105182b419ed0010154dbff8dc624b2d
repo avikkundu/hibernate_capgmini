@@ -1,0 +1,21 @@
+package CoreJava;
+
+public class Operators {
+
+	public static void main(String[] args) {
+		
+		int a=5,b=6;
+		int result =a+b;
+		System.out.println(result);
+		
+		System.out.println(a>b);
+		System.out.println((a!=b) && (a>b));
+		
+		int assign=0;
+		assign+=a*b;
+		
+		System.out.println(assign);
+
+	}
+
+}

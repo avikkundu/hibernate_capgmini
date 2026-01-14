@@ -1,0 +1,32 @@
+package CoreJava;
+
+public class ReturnCalculator {
+    
+	public static int add(int a,int b) {
+		System.out.println(a+b);
+		return a+b;
+	}
+	public static int subtract(int a,int b) {
+		System.out.println(a-b);
+		return a-b;
+	}
+	public static int multiply(int a,int b) {
+		System.out.println(a*b);
+		return a*b;
+	}
+	public static int divide(int a,int b) {
+		System.out.println(a/b);
+		return a/b;
+	}
+	public static void main(String[] args) {
+	 
+		System.out.println(add(5,3));
+		System.out.println(subtract(5,3));
+		System.out.println(multiply(5,3));
+		System.out.println(divide(5,3));
+		
+		
+
+	}
+
+}

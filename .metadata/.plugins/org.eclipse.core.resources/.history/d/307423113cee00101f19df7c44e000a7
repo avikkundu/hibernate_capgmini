@@ -1,0 +1,33 @@
+package CoreJava;
+
+public class Check {
+
+	public static void main(String[] args) {
+		 
+		 int a = 5;
+
+	       if (a <= 10) {
+
+	           System.out.print(a + " ");
+
+	           if (a >= 10) {
+
+	               System.out.print(a + a + " ");
+
+	               System.out.print(a + " ");
+
+	           } else {
+
+	               System.out.print(a * a + " ");
+
+	           }
+
+	       } else {
+
+	           System.out.print((a + a - a) + " ");
+
+	       }
+
+	}
+
+}

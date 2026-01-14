@@ -1,0 +1,38 @@
+package CoreJava;
+
+public class Person {
+
+	
+	byte  emp_type;
+ 	short age;
+	int   id;
+	long  phone_number;
+	
+	float   points;
+	double  salary;
+	
+	boolean isPresent;
+	char  gender;
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Person person=new Person();
+		System.out.println("Initial :: ");
+		System.out.println(person.age+" "+ person.emp_type+" "+person.gender+" "+person.id+" "+person.isPresent+" "+person.phone_number+" "+person.points+" "+person.salary);
+		
+		person.age=10;
+		person.emp_type=1;
+		person.id=111;
+		person.phone_number=987543210;
+		person.points=10.2f;
+		person.salary=100000.00;
+		person.isPresent=true;
+		person.gender='m';
+		System.out.println("Final :: ");
+		System.out.println(person.age+" "+ person.emp_type+" "+person.gender+" "+person.id+" "+person.isPresent+" "+person.phone_number+" "+person.points+" "+person.salary);
+		
+
+	}
+
+}

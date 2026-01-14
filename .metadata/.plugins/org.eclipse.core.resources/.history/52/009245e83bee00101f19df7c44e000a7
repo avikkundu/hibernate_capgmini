@@ -1,0 +1,19 @@
+package CoreJava;
+
+public class Check {
+
+	public static void main(String[] args) {
+		 
+		  int a = 3;
+
+	       while (a != 0) {
+
+	           a++;
+
+	       }
+
+	       System.out.print("hello" + " ");
+
+	}
+
+}

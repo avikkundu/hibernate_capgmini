@@ -1,0 +1,14 @@
+package CoreJava;
+
+public class Check {
+
+	public static void main(String[] args) {
+		 
+		 while(1<=5) {
+
+		       System.out.println(1<4);
+
+		   }
+	}
+
+}
